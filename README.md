@@ -1,3 +1,6 @@
+**fork brasileira pra estudo, código totalmente do criador original Não sou o dono !!!!!**
+
+
 <h1 align="center">Roxy<br>
 <a href="https://www.curseforge.com/minecraft/mc-mods/roxy"><img src="https://img.shields.io/badge/CurseForge-1.21.1-orange?style=for-the-badge"></a>
 <a href="https://modrinth.com/mod/roxy"><img src="https://img.shields.io/badge/Modrinth-1.21.1-green?style=for-the-badge"></a>
